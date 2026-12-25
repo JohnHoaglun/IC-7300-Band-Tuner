@@ -4,7 +4,7 @@ Canonical version: `VERSION`. Earlier development history remains private.
 
 ## 0.0.14
 
-- Prepare the first public source release and Apple Silicon Mac app download with setup, operation, simulation and build instructions.
+- Publish the first public source release and verified Apple Silicon Mac app ZIP/checksum with setup, operation, simulation and build instructions.
 - Fix selected-band single-point verification to choose that band's first reviewed point.
 - Keep unsupported band arguments out of fixed-carrier and single-point CLI actions.
 - Select only a compatible Python 3.10+ interpreter and clarify reference-station versus user-station validation.

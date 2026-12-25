@@ -14,12 +14,14 @@
 
 - [x] Strict tests, import orders, full simulation and native bundle self-check.
 - [x] Verify extracted app ZIP, architecture, checksum and test/code ratio.
-- [ ] Commit clean public main; create public repository and push main only.
-- [ ] Publish app release and verify remote source/assets.
-- [ ] Update private project note with repository/download links.
+- [x] Commit clean public main; create public repository and push main only.
+- [x] Publish app release and verify remote source/assets.
+- [x] Update private project note with repository/download links.
 
 ## Limits
 
 The full hardware validation used the packaged backend; native GUI buttons were not used for that run. Other operators must verify their own stations. No further RF, capture or installed-app replacement is part of publication.
 
 Release checks: 43 tests passed; 85 simulated points; extracted arm64 bundle signature/self-check passed; hand-maintained tests/production 545/1530 lines (35.6%).
+
+Published: [repository](https://github.com/JohnHoaglun/IC-7300-Band-Tuner) and [release](https://github.com/JohnHoaglun/IC-7300-Band-Tuner/releases/tag/v0.0.14). Public visibility, main-only branch, clean root history, README and uploaded asset checksum verified.
