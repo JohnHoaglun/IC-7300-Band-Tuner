@@ -28,5 +28,5 @@ Published: [repository](https://github.com/JohnHoaglun/IC-7300-Band-Tuner) and [
 
 ## README screenshot
 
-- [ ] Capture and inspect the released app window only.
-- [ ] Embed the screenshot in README, verify the image/link and publish.
+- [x] Capture and inspect the released app window only.
+- [x] Embed the screenshot in README, verify the image/link and publish.

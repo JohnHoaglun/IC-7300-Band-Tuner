@@ -4,6 +4,10 @@ A Mac app that helps populate an **SGC SG-237 automatic antenna tuner's memories
 
 [Download the Mac app](https://github.com/JohnHoaglun/IC-7300-Band-Tuner/releases/latest) · [IC-7300 Clock companion project](https://github.com/JohnHoaglun/IC-7300-Clock)
 
+![IC-7300 Band Tuner app showing the reviewed frequency plan and controls](assets/ic-7300-band-tuner.png)
+
+*App v0.0.14 on the initial review screen, before choosing a report folder or connecting to the radio.*
+
 ## Requirements and installation
 
 - Apple Silicon Mac, macOS 13 or newer. The prebuilt download is arm64.
