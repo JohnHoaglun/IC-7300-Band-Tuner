@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.app/
+results/
+dist/
+.DS_Store
+RESEARCH.md
+assets-private/
+LOCAL_PATHS.md
+.env
+*.key
+*.pem
+*.bundle
