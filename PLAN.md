@@ -19,3 +19,7 @@ No automatic transmit or device access on startup. No frequency changes while ke
 ## Verification
 
 Run Python tests with warnings as errors, both module import orders with device opens forbidden, an 85-point labelled simulation, native selected-band argument checks, signed-bundle verification and archive extraction/self-check. Measure hand-maintained test/production lines before committing. Source and app assets must exclude station reports, research and private development history.
+
+## README application screenshot
+
+The user requested an application screen capture in the public README. Work is sequential because capture, image inspection and the README reference depend on each other. Open the existing released app normally, capture only its window, inspect the result for readability/private content, add the asset and README reference, verify and push. No radio action or installed-app replacement. Stop if screen capture is unavailable or the intended window cannot be isolated.

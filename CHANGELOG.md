@@ -2,6 +2,10 @@
 
 Canonical version: `VERSION`. Earlier development history remains private.
 
+## 0.0.15
+
+- Add a real application-window screenshot to the public README. Documentation-only update; downloadable app remains at the preceding release.
+
 ## 0.0.14
 
 - Publish the first public source release and verified Apple Silicon Mac app ZIP/checksum with setup, operation, simulation and build instructions.
