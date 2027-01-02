@@ -16,3 +16,5 @@ Canonical version: `VERSION`. Earlier development history remains private.
 - Reference validation: 85 real points, 79 matched and six timed out; no failed/aborted points, receive and settings restored. Full run used the packaged backend rather than native GUI-button automation.
 
 - 0.0.16 — Added the shared Gitleaks check for pushes and pull requests.
+
+- 0.0.17 — Added applicable dependency, container, or language-specific static checks through the shared hardening workflow.
