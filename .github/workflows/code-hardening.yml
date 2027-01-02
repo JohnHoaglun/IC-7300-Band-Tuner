@@ -1,0 +1,15 @@
+name: Code hardening
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  hardening:
+    uses: JohnHoaglun/delivery-templates/.github/workflows/code-hardening.yml@2c94cd693e240569cc7bf044908cd24e7f52543f
+    with:
+      static-scan: true
