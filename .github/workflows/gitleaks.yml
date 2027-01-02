@@ -1,0 +1,12 @@
+name: Secret scan
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  secret-scan:
+    uses: JohnHoaglun/delivery-templates/.github/workflows/secret-scan.yml@d8328784dbe3ec4ffdd79269b96590f9b06fb9cc
