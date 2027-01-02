@@ -14,3 +14,5 @@ Canonical version: `VERSION`. Earlier development history remains private.
 - Select only a compatible Python 3.10+ interpreter and clarify reference-station versus user-station validation.
 - Retain the hardware-tested RF engine, five-second SWR stability, 30-second cutoff and saved-state restoration.
 - Reference validation: 85 real points, 79 matched and six timed out; no failed/aborted points, receive and settings restored. Full run used the packaged backend rather than native GUI-button automation.
+
+- 0.0.16 — Added the shared Gitleaks check for pushes and pull requests.
